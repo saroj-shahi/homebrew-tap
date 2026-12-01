@@ -1,6 +1,6 @@
 cask "vibecheck" do
-  version "1.11"
-  sha256 "2223b69d7e7abbea15b58ac0dbcf5c7d973fedae75d6325223b36ce9027b7ed9"
+  version "1.12"
+  sha256 "c8fb9f584f241f6fc8dfc13cc1f77f021d7e795d20072c9ea874b02671d9decb"
 
   url "https://github.com/saroj-shahi/vibecheck/releases/download/v#{version}/VibeCheck.zip"
   name "VibeCheck"
