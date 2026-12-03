@@ -7,13 +7,12 @@ cask "bezel-critter" do
   desc "Tiny realistic creatures living inside your MacBook notch"
   homepage "https://github.com/saroj-shahi/bezel-critter"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "BezelCritter.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/BezelCritter.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/BezelCritter.app"]
   end
 
   uninstall quit: [
