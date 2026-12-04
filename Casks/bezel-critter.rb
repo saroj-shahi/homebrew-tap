@@ -1,6 +1,6 @@
 cask "bezel-critter" do
-  version "1.1.1"
-  sha256 "82f33403e4dfdb5caf1d26797668c4038a20297d2df44bf3b2696dac991f35a9"
+  version "1.2.0"
+  sha256 "72d0e36ac75e91ed3d1f4edf8637a0f9a66062604224d845abc6f8f3a474e88d"
 
   url "https://github.com/saroj-shahi/bezel-critter/releases/download/v#{version}/BezelCritter-#{version}.zip"
   name "Bezel Critter"
